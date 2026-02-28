@@ -1,6 +1,6 @@
 ## 📖 Sobre o Projeto
 
-Projeto com foco em aprendizado de construção de estados e componentes `React`
+Projeto com foco em estados e tipagens, manipulação de dados e Desenvolvimento Avançado em React
 
 ## 🚀 Tecnologias Utilizadas
 
